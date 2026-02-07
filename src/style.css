@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* Override PrimeVue defaults if needed */
+.p-component {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+}
+.p-card {
+  background-color: white !important;
+  border: 1px solid #e9e9ea !important;
+}
+
+.p-button-outlined {
+  border: 1px solid #d2d3d4 !important;
+  color: #1f2229 !important;
+  font-weight: 450 !important;
+  font-size: 16px !important;
+}
+.p-select,
+.p-select-list-container {
+  background-color: white !important;
+  border: 1px solid #d2d3d4 !important;
+}
+.p-select-label {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0%;
+}
+.p-select-option {
+  color: #1f2229 !important;
+}
+.p-select-option-selected {
+  background: #f7fbf4 !important;
+  color: #4b772f !important;
+}
+.p-progressspinner-circle {
+  stroke: var(--p-primary-color, #3b82f6) !important;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.stat-item {
+  flex: 1;
+  padding: 0 1rem;
+  border-left: 5px solid transparent;
+  margin-right: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.stat-item:last-child {
+  margin-right: 0;
+}
+
+.stat-label {
+  font-weight: 450;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: #1f2229;
+}
+
+.stat-value {
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -2%;
+  color: #1f2229;
+}
+
+/* Colored side bars like the image */
+.stat-item.total {
+  border-left: 2px solid #1ca8dd; /* blue */
+}
+
+.stat-item.active {
+  border-left: 2px solid #84bd60; /* green */
+}
+
+.stat-item.inactive {
+  border-left: 2px solid #6f8990; /* gray */
+}
+
+.p-card {
+  box-shadow: none !important;
+  border-radius: 4px !important;
+}
+
+.p-card-header {
+  padding: 12px !important;
+}
+
+.p-card-body {
+  padding: 16px !important;
+}
+
+.p-card-content {
+  padding: 0 !important;
+}
